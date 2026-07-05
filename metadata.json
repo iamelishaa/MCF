@@ -1,0 +1,7 @@
+{
+  "name": "MCF Foundation Mobile Builder",
+  "description": "Interactive mobile app builder, simulator, and code explorer for the Metaphysics Christ Foundation website wrapper using Expo React Native.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
